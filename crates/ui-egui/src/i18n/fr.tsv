@@ -3921,3 +3921,91 @@ Vocal pitch	Extra high	Très aiguë
 	Slow Zoom and Pan	Zoom et panoramique lents
 Panel tab	Media Browser	Médias
 Panel tab	Info	Infos
+	0. Export Script text	0. Exporter le texte du script
+	1. Import Text	1. Importer le texte
+	2. Add clips	2. Ajouter des clips
+	3. Follow candles	3. Suivre les traits
+	4. Add marks	4. Ajouter des repères
+	A candle shows a take's row coverage. Double-click a candle or thumbnail to open Source; press Space to play.	Un trait montre les lignes couvertes par une prise. Double-cliquez sur un trait ou une vignette pour l'ouvrir dans Source ; appuyez sur Espace pour lire.
+	Add Another Candle	Ajouter un autre trait
+	Add Script Mark	Ajouter un repère de script
+	Add a mark at the Source playhead; cues the selected candle's source if needed	Ajoute un repère à la tête de lecture de Source ; charge au besoin la source du trait sélectionné
+	Add or edit Page on the selected line	Ajouter ou modifier la page de la ligne sélectionnée
+	Add or edit Scene on the selected line	Ajouter ou modifier la scène de la ligne sélectionnée
+	Cancel relink	Annuler la reliaison
+	Candle Color	Couleur du trait
+	Candle color	Couleur du trait
+	Cannot read script as UTF-8 text: {error}	Impossible de lire le script comme texte UTF-8 : {error}
+	Cannot read script: {error}	Impossible de lire le script : {error}
+	Choose a script	Choisir un script
+	Choose linked take ({count})	Choisir la prise liée ({count})
+	Clear Offscreen	Retirer « hors champ »
+	Click to cue Source; Command/Ctrl-drag to move this mark to another script line	Cliquez pour caler Source ; faites glisser avec Commande/Ctrl pour déplacer ce repère vers une autre ligne du script
+	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length	Faites glisser avec Commande (Mac) ou Ctrl (Windows) pour ajuster la longueur du trait
+	Confirm Same Footage and Relink	Confirmer qu'il s'agit des mêmes images et relier
+	Delete Line	Supprimer la ligne
+	Delete Mark	Supprimer le repère
+	Double-click to edit Page	Double-cliquez pour modifier la page
+	Double-click to edit Scene	Double-cliquez pour modifier la scène
+	Drag the tab to move the panel	Faites glisser l'onglet pour déplacer le panneau
+	Drag to change script wrapping	Faites glisser pour changer le retour à la ligne du script
+	Drag to change the script's left margin	Faites glisser pour changer la marge gauche du script
+	Edit Line	Modifier la ligne
+	FilmCraft cannot confirm this is the same footage used by linked Script takes.	FilmCraft ne peut pas confirmer qu'il s'agit des mêmes images que celles des prises liées au script.
+	Find in Project	Rechercher dans le projet
+	Find in Script	Rechercher dans le script
+	Get started with Script	Premiers pas avec le script
+	If it is the same footage, confirm the relink to preserve their marks. Otherwise cancel and replace the takes in Script.	S'il s'agit des mêmes images, confirmez la reliaison pour garder leurs repères. Sinon, annulez et remplacez les prises dans le script.
+	Import Text…	Importer un texte…
+	Insert Line Below	Insérer une ligne en dessous
+	Jump to {caption} label	Aller à l'étiquette {caption}
+	Left margin	Marge gauche
+	Lined Script	Script ligné
+	Mark Offscreen	Marquer hors champ
+	Mark or clear the selected candle rows as off-screen	Marquer ou démarquer comme hors champ les lignes sélectionnées du trait
+	Move Left	Déplacer vers la gauche
+	Move Right	Déplacer vers la droite
+	Next match (Enter)	Résultat suivant (Entrée)
+	No matches	Aucun résultat
+	Open Script	Ouvrir un script
+	Page	Page
+	Pasted text exceeds the 4 MiB limit.	Le texte collé dépasse la limite de 4 Mio.
+	Plain text .txt supported.	Texte brut .txt pris en charge.
+	Plain-text script	Script en texte brut
+	Previous match (Shift+Enter)	Résultat précédent (Maj+Entrée)
+	Reattach this candle's source first.	Rattachez d'abord la source de ce trait.
+	Rebind to Selected Project Clip	Relier au clip sélectionné dans le projet
+	Reconnect every matching candle in all scripts. Matching footage keeps its marks; other replacements require review.	Reconnecte chaque trait correspondant dans tous les scripts. Les mêmes images gardent leurs repères ; les autres remplacements sont à vérifier.
+	Reconnected {count} Script candle(s)	{count} trait(s) de script reconnecté(s)
+	Relink canceled; Script marks were preserved.	Reliaison annulée ; les repères du script sont conservés.
+	Replace and Clear Marks	Remplacer et effacer les repères
+	Replace matching candles and clear their marks?	Remplacer les traits correspondants et effacer leurs repères ?
+	Replace take?	Remplacer la prise ?
+	Review Script marks	Vérifier les repères du script
+	Save your .txt file as UTF-8 plain text, then choose Import Text… above. Or choose New to write a script.	Enregistrez votre fichier .txt en texte brut UTF-8, puis choisissez Importer un texte… ci-dessus. Ou choisissez Nouveau pour écrire un script.
+	Script	Script
+	Script Thumbnail Back	Vignette de script précédente
+	Script Thumbnail Forward	Vignette de script suivante
+	Script help	Aide du script
+	Script section copied	Section du script copiée
+	Script settings	Réglages du script
+	Script text exceeds the 4 MiB import limit	Le texte du script dépasse la limite d'importation de 4 Mio
+	Script text needs room for five leading setup lines	Le texte du script doit laisser la place à cinq lignes de réglage au début
+	Search text	Rechercher du texte
+	Select a candle row, find the matching frame in Source, then click the diamond Mark button in Script. Click a mark to return to that frame.	Sélectionnez une ligne d'un trait, trouvez l'image correspondante dans Source, puis cliquez sur le bouton losange Repère du script. Cliquez sur un repère pour revenir à cette image.
+	Select one available media clip, subclip, or multicamera source in Project first.	Sélectionnez d'abord dans le projet un clip média, un sous-clip ou une source multicaméra disponible.
+	Select rows, then drag a clip from the Project panel onto the selection.	Sélectionnez des lignes, puis faites glisser un clip du panneau Projet sur la sélection.
+	Set selected candle rows to the current color; right-click for palette	Applique la couleur actuelle aux lignes sélectionnées du trait ; clic droit pour la palette
+	Show line numbers	Afficher les numéros de ligne
+	Show row colors	Afficher les couleurs des lignes
+	Take	Prise
+	Text size	Taille du texte
+	The control server can't listen on 127.0.0.1:{port}: {error}	Le serveur de contrôle ne peut pas écouter sur 127.0.0.1:{port} : {error}
+	This replacement could be different footage. Old script marks would point to the wrong frames.	Ce remplacement peut contenir d'autres images. Les anciens repères du script pointeraient vers de mauvaises images.
+	This updates every matching candle in all scripts.	Ceci met à jour chaque trait correspondant dans tous les scripts.
+	Thumbnail size	Taille des vignettes
+	Toggle Script Offscreen	Basculer « hors champ » dans le script
+	Untitled Script	Script sans titre
+	Wrap margin	Marge de retour à la ligne
+	{current} of {count}	{current} sur {count}
+	{n} Script-linked clip(s) still need review. Select each remaining source to relink.	{n} clip(s) lié(s) au script reste(nt) à vérifier. Sélectionnez chaque source restante pour la relier.
