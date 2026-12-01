@@ -1,1 +1,1 @@
-953bd6a75f6d9e2f4caa8449052dbefeee6c9f95eb9beb04a06e1a7ba365a24a  FilmCraft-perso-0.20.1-5-Setup.exe
+dcdd5a355bc5390d9da83975802e0a0b3b649e76d838e2848b22915314259ff7  FilmCraft-perso-0.21.0-Setup.exe

@@ -1,9 +1,9 @@
-FilmCraft (perso) 0.20.1
+FilmCraft (perso) 0.21.0
 ========================
 
-Votre version personnelle de FilmCraft : la version de développement de storytold/filmcraft
-(main du 25 novembre 2026), avec vos 14 propositions de modifications fusionnées et les
-corrections faites pendant la recette.
+Votre version personnelle de FilmCraft : la version officielle 0.21.0 de storytold/filmcraft,
+avec vos 14 propositions de modifications fusionnées, les corrections faites pendant la recette
+et les nouveaux outils de montage ci-dessous.
 
 Elle s'installe à côté du FilmCraft officiel sans le remplacer, et partage les mêmes
 préférences et projets.
