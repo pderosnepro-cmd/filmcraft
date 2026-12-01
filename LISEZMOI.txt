@@ -32,7 +32,7 @@ Bon à savoir
   « Exécuter quand même ».
 - Compilé depuis Linux avec la chaîne MinGW (cible x86_64-pc-windows-gnu) et Rust 1.95, et non
   avec la chaîne Microsoft des versions officielles. Le décodage matériel Windows (Media
-  Foundation, Direct3D 11) est compris. Ce binaire n'a pas encore été lancé sur un vrai Windows :
+  Foundation, Direct3D 11) est compris. Installé et lancé sur Windows le 1er décembre 2026 :
   signalez tout souci.
 - Désinstallation : Paramètres Windows > Applications > « FilmCraft (perso) », ou le raccourci
   « Désinstaller » du menu Démarrer. Vos projets et préférences ne sont pas supprimés.
